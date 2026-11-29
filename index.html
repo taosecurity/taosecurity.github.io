@@ -36,7 +36,7 @@ a { color: var(--accent); }
 .toc a:hover, .toc a:focus-visible { background: var(--side-hover); color: #fff; outline: none; }
 .toc a.active { background: rgba(255,255,255,.12); color: #fff; font-weight: 600; }
 .toc a.edge { box-shadow: inset 4px 0 0 hsl(var(--h) 30% 32%); }
-.toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }   /* after .active, so focus always shows */
+.toc a:focus-visible { outline: 2px solid #8ea6ff; outline-offset: 1px; }   /* after .active, so focus always shows; light blue, since the menu is dark in both themes */
 main { max-width: 100rem; display: grid; gap: 28px; min-width: 0;
   padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 h1, h2, h3 { line-height: 1.2; text-wrap: balance; margin: 0; }
@@ -125,7 +125,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">12 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-11-29 16:04 UTC</p>
+  <p class="eyebrow">12 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-11-29 16:06 UTC</p>
   <h1>Richard Presents Development Hub</h1>
   <p class="lede">These are free tools and references for Starfield players and modders: console commands, item and place IDs, game settings, globals and quests,
   the record types behind every plugin, every game version, how Starfield modding is doing on Nexus Mods and how much it is played on Xbox. Three worked examples show how the game works, such as how to trace
@@ -137,7 +137,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
   <h2>What's new</h2>
   <p>These are the changes since the last update on 2026-11-28.</p>
   <ul>
-    <li><strong>2026-11-29.</strong> <a href="#trends"><strong>A new look</strong></a>: The hub now looks like the worked examples: each group sits in its own colored panel, and on a computer the menu on the left highlights the part of the page you are reading.</li>
+    <li><strong>2026-11-29.</strong> <a href="https://taosecurity.github.io/starfield-scene-hunt/"><strong>A new look</strong></a>: The hub now has the same look as the Scene Hunt and Load Order Facts pages: each group sits in its own colored panel, and on a computer the menu on the left highlights the part of the page you are reading.</li>
   </ul>
 </section>
 <section id="trends" class="cat" style="--h: 215">
@@ -422,19 +422,27 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
   var links = [].slice.call(document.querySelectorAll('.toc a.sec'));
   var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
   if (!targets.length) return;
-  var current = null, queued = false;
+  var current = null, queued = false, lock = null;
   function update() {
     queued = false;
     var h = document.documentElement.scrollHeight, id = targets[0].id;
+    if (lock) { mark(lock); return; }
     // at the very bottom the short last section can't reach the line, so it wins; not when the whole page fits
     var bottom = h > window.innerHeight && Math.ceil(window.innerHeight + window.scrollY) >= h - 4;
     for (var i = 0; i < targets.length; i++) { if (targets[i].getBoundingClientRect().top <= 100) id = targets[i].id; }
     if (bottom) id = targets[targets.length - 1].id;
+    mark(id);
+  }
+  function mark(id) {
     if (id === current) return;
     current = id;
     links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + id); });
   }
   function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+  // A clicked section link stays lit until the reader scrolls by hand (a section near the end can't reach the line).
+  links.forEach(function (a) { a.addEventListener('click', function () { lock = a.getAttribute('href').slice(1); mark(lock); }); });
+  function unlock() { if (lock) { lock = null; queue(); } }
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (t) { window.addEventListener(t, unlock, { passive: true, capture: true }); });
   window.addEventListener('scroll', queue, { passive: true });
   window.addEventListener('resize', queue);
   update();
