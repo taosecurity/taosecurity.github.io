@@ -35,6 +35,7 @@ a { color: var(--accent); }
 .toc a span { color: var(--side-muted); font: 12px var(--mono); }
 .toc a:hover, .toc a:focus-visible { background: var(--side-hover); color: #fff; }
 .toc a.active { background: rgba(255,255,255,.12); color: #fff; font-weight: 600; }
+.toc a.active:hover { background: rgba(255,255,255,.18); }
 .toc a.edge { box-shadow: inset 4px 0 0 hsl(var(--h) 30% 32%); }
 .toc a:focus-visible { outline: 2px solid #8ea6ff; outline-offset: 1px; }   /* after .active, so focus always shows; light blue, since the menu is dark in both themes */
 main { max-width: 100rem; display: grid; gap: 28px; min-width: 0;
@@ -125,7 +126,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">12 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-11-29 16:08 UTC</p>
+  <p class="eyebrow">12 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-11-29 16:10 UTC</p>
   <h1>Richard Presents Development Hub</h1>
   <p class="lede">These are free tools and references for Starfield players and modders: console commands, item and place IDs, game settings, globals and quests,
   the record types behind every plugin, every game version, how Starfield modding is doing on Nexus Mods and how much it is played on Xbox. Three worked examples show how the game works, such as how to trace
@@ -137,7 +138,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
   <h2>What's new</h2>
   <p>These are the changes since the last update on 2026-11-28.</p>
   <ul>
-    <li><strong>2026-11-29.</strong> <a href="https://taosecurity.github.io/starfield-scene-hunt/"><strong>A new look</strong></a>: The hub now has the same look as the Scene Hunt and Load Order Facts pages: each group sits in its own colored panel, and on a computer the menu on the left highlights the part of the page you are reading.</li>
+    <li><strong>2026-11-29.</strong> <a href="https://taosecurity.github.io/starfield-scene-hunt/"><strong>Same look as Scene Hunt</strong></a>: The hub now has the same look as the Scene Hunt and Load Order Facts pages: each group sits in its own colored panel, and on a computer the menu on the left highlights the part of the page you are reading.</li>
   </ul>
 </section>
 <section id="trends" class="cat" style="--h: 215">
@@ -438,7 +439,12 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
     // is on screen, else the last one. Not when the whole page fits.
     var bottom = h > window.innerHeight && Math.ceil(window.innerHeight + window.scrollY) >= h - 4;
     for (var i = 0; i < targets.length; i++) { if (targets[i].getBoundingClientRect().top <= 100) id = targets[i].id; }
-    if (bottom) id = hashSection() || targets[targets.length - 1].id;
+    if (bottom) {
+      // only a jump to a section after the one at the line counts; an old jump the reader scrolled past doesn't
+      var jumped = hashSection(), line = id;
+      id = jumped && targets.indexOf(document.getElementById(jumped)) > targets.indexOf(document.getElementById(line))
+        ? jumped : targets[targets.length - 1].id;
+    }
     if (id === current) return;
     current = id;
     links.forEach(function (a) {
