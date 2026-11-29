@@ -126,7 +126,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">12 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-11-29 17:00 UTC</p>
+  <p class="eyebrow">12 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-11-29 17:03 UTC</p>
   <h1>Richard Presents Development Hub</h1>
   <p class="lede">These are free tools and references for Starfield players and modders: console commands, item and place IDs, game settings, globals and quests,
   the record types behind every plugin, every game version, how Starfield modding is doing on Nexus Mods and how much it is played on Xbox. Three worked examples show how the game works, such as how to trace
@@ -136,9 +136,10 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </header>
 <section id="whats-new" class="cat" style="--h: 25">
   <h2>What's new</h2>
-  <p>These are the changes since the last update on 2026-11-29.</p>
+  <p>These are the changes since the last update on 2026-11-28.</p>
   <ul>
     <li><strong>2026-11-29.</strong> <a href="https://taosecurity.github.io/starfield-console-commands/"><strong>One look for every site</strong></a>: The hub and the sites it lists now share one look: a slightly wider menu that highlights the part of the page you are reading, a What&#x27;s new panel near the top, colored panels for the explanations and the same footer, and Console Commands, Game Settings and Record Types no longer scroll sideways on a phone.</li>
+    <li><strong>2026-11-29.</strong> <a href="https://taosecurity.github.io/starfield-scene-hunt/"><strong>Same look as Scene Hunt</strong></a>: The hub now has the same look as the Scene Hunt and Load Order Facts pages: each group sits in its own colored panel, and on a computer the menu on the left highlights the part of the page you are reading.</li>
   </ul>
 </section>
 <section id="trends" class="cat" style="--h: 215">
@@ -421,9 +422,8 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </main>
 </div>
 <script>
-/* SiteStyle house kit: spy.js (2026-11-29)
-   Lights the menu link of the section in view. This is the Development Hub's script (StarfieldEssentialsHub\build.py,
-   SPY, hub 0e274e3, after five code-review rounds) made generic. Inline it in a <script> at the end of <body>;
+/* Menu highlight (2026-11-29)
+   Lights the menu link of the section in view. It is the same script on every Richard Presents page. Inline it in a <script> at the end of <body>;
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
