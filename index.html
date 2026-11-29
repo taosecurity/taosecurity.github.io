@@ -24,7 +24,7 @@
 html { background: var(--bg); }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
 a { color: var(--accent); }
-.layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 100vh; align-items: start; }
+.layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; align-items: start; }
 .toc { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--side); color: var(--side-text);
   padding-block: 20px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: 12px; }
 .toc ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1px; }
@@ -85,7 +85,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </head>
 <body>
 <div class="layout">
-<nav class="toc" aria-label="Sections"><ul>
+<nav class="toc" aria-label="Sections" data-spy="a.sec"><ul>
   <li><a class="sec" href="#top">Top</a></li>
   <li class="gap"><a class="sec edge" style="--h: 25" href="#whats-new">What's new</a></li>
   <li class="gap"><a class="sec edge" style="--h: 215" href="#trends">Trends <span>2</span></a></li>
@@ -122,11 +122,11 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
   <li class="gap"><a class="sec edge" style="--h: 190" href="#general">General purpose tools <span>2</span></a></li>
   <li><a class="sub edge" style="--h: 190" href="#squaresnap">SquareSnap</a></li>
   <li><a class="sub edge" style="--h: 190" href="#bejview">BejView</a></li>
-  <li class="gap"><a class="sec edge" style="--h: 220" href="#about">About</a></li>
+  <li class="gap"><a class="sec edge" style="--h: 297" href="#about">About</a></li>
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">12 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-11-29 16:10 UTC</p>
+  <p class="eyebrow">12 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-11-29 17:00 UTC</p>
   <h1>Richard Presents Development Hub</h1>
   <p class="lede">These are free tools and references for Starfield players and modders: console commands, item and place IDs, game settings, globals and quests,
   the record types behind every plugin, every game version, how Starfield modding is doing on Nexus Mods and how much it is played on Xbox. Three worked examples show how the game works, such as how to trace
@@ -136,9 +136,9 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </header>
 <section id="whats-new" class="cat" style="--h: 25">
   <h2>What's new</h2>
-  <p>These are the changes since the last update on 2026-11-28.</p>
+  <p>These are the changes since the last update on 2026-11-29.</p>
   <ul>
-    <li><strong>2026-11-29.</strong> <a href="https://taosecurity.github.io/starfield-scene-hunt/"><strong>Same look as Scene Hunt</strong></a>: The hub now has the same look as the Scene Hunt and Load Order Facts pages: each group sits in its own colored panel, and on a computer the menu on the left highlights the part of the page you are reading.</li>
+    <li><strong>2026-11-29.</strong> <a href="https://taosecurity.github.io/starfield-console-commands/"><strong>One look for every site</strong></a>: The hub and the sites it lists now share one look: a slightly wider menu that highlights the part of the page you are reading, a What&#x27;s new panel near the top, colored panels for the explanations and the same footer, and Console Commands, Game Settings and Record Types no longer scroll sideways on a phone.</li>
   </ul>
 </section>
 <section id="trends" class="cat" style="--h: 215">
@@ -172,7 +172,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It lists every console and script command, with what it does, its parameters and examples you can copy.</p>
       <p class="use">Look up a command and how to type it.</p>
       <div class="chips"><span class="chip">1,526 commands</span></div>
-      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-21</p>
+      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-29</p>
       <span class="go" aria-hidden="true">Open &rarr;</span>
     </article>
     <article class="card" id="item-ids">
@@ -180,7 +180,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It gives the FormIDs of every spawnable item in the base game and the add-ons, with copyable player.additem commands.</p>
       <p class="use">Give yourself a weapon, suit, resource or aid item.</p>
       <div class="chips"><span class="chip">base game + add-ons</span><span class="chip">6,019 items</span></div>
-      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-21</p>
+      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-29</p>
       <span class="go" aria-hidden="true">Open &rarr;</span>
     </article>
     <article class="card" id="locations">
@@ -188,7 +188,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It lists every place you can reach with the coc command, with readable names, planets and systems.</p>
       <p class="use">Jump straight to a city, ship interior or point of interest.</p>
       <div class="chips"><span class="chip">base game, Free Lanes and 4 add-ons</span><span class="chip">1,118 places</span></div>
-      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-21</p>
+      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-29</p>
       <span class="go" aria-hidden="true">Open &rarr;</span>
     </article>
     <article class="card" id="game-settings">
@@ -196,7 +196,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It lists every game setting and INI setting with its built-in default value, and the ones Starfield.esm changes.</p>
       <p class="use">Find a setting to read or change with getgs / setgs or getini / setini.</p>
       <div class="chips"><span class="chip">6,834 game settings</span><span class="chip">4,923 INI settings</span><span class="chip">+3,781 Creation Kit only</span></div>
-      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-21</p>
+      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-29</p>
       <span class="go" aria-hidden="true">Open &rarr;</span>
     </article>
     <article class="card" id="globals-and-quests">
@@ -204,7 +204,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It lists every global variable and quest, with starting values, the quests that use each global, every quest stage with the developers&#x27; note, and copyable commands.</p>
       <p class="use">Get a stuck quest moving, or see what a global like a companion timer does.</p>
       <div class="chips"><span class="chip">base game + add-ons</span><span class="chip">3,711 globals</span><span class="chip">2,727 quests</span><span class="chip">20,688 stages</span></div>
-      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-21</p>
+      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-29</p>
       <span class="go" aria-hidden="true">Open &rarr;</span>
     </article>
     <article class="card" id="record-types">
@@ -212,7 +212,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It is a plain-English guide to every record type in Starfield.esm (GMST, KYWD, NPC_, CELL, QUST and the rest), with counts and real editor IDs.</p>
       <p class="use">Understand what xEdit, Spriggit and conflict reports are talking about.</p>
       <div class="chips"><span class="chip">Starfield.esm</span><span class="chip">180 record types</span><span class="chip">3,829,246 records</span><span class="chip">+6 types only in add-ons</span></div>
-      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-21</p>
+      <p class="meta">Starfield 1.16.244.0 &middot; built 2026-11-29</p>
       <span class="go" aria-hidden="true">Open &rarr;</span>
     </article>
     <article class="card" id="version-history">
@@ -403,7 +403,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
     </article>
   </div>
 </section>
-<section id="about" class="cat" style="--h: 220">
+<section id="about" class="cat" style="--h: 297">
   <h2>About</h2>
   <ul>
     <li>Each site is a single page that works in any browser, on a phone too, with search built in. There's no sign-up, no ads and no tracking.</li>
@@ -414,50 +414,112 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
   </ul>
 </section>
 <footer>
-  <p><a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> of Richard Presents Starfield Essentials made these pages: <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">youtube.com/@RichardBejtlich</a>.</p>
+  <p><a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> of Richard Presents Starfield Essentials made this page: <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">youtube.com/@RichardBejtlich</a>.</p>
+  <p>This is an unofficial page, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.</p>
+  <p>The source is at <a href="https://github.com/taosecurity/taosecurity.github.io" target="_blank" rel="noopener">github.com/taosecurity/taosecurity.github.io</a>.</p>
 </footer>
 </main>
 </div>
 <script>
+/* SiteStyle house kit: spy.js (2026-11-29)
+   Lights the menu link of the section in view. This is the Development Hub's script (StarfieldEssentialsHub\build.py,
+   SPY, hub 0e274e3, after five code-review rounds) made generic. Inline it in a <script> at the end of <body>;
+   it has no dependencies and changes nothing but the links' "active" class and aria-current.
+
+   Settings, as attributes on the menu element (all optional):
+     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). The hub uses
+                           a.sec so the indented card links never light up.
+     data-spy-line="100"   how far from the top of the window, in px, a section's top must reach to count as
+                           "in view" (default 100). Keep it larger than the sections' scroll-margin-top, so a
+                           menu click always lights the section it jumped to.
+   The menu element is the first element with a data-spy attribute, or else the first .toc.
+
+   window.houseSpy.refresh() asks for a fresh check. The script already rechecks after scrolling, resizing,
+   an address-bar change, any change in the page's size (a search that hides rows or sections, a fold that
+   opens, a chart that draws) and any change to a section's hidden, class or style attribute, so a page
+   rarely needs it. */
 (function () {
-  var links = [].slice.call(document.querySelectorAll('.toc a.sec'));
-  var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
-  if (!targets.length) return;
-  var current = null, queued = false;
-  // The section the address bar points at (a menu click, Back/Forward or a shared link sets it), if it is on screen.
-  function hashSection() {
-    var el = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
-    var sec = el && el.closest('section, header');
-    if (!sec || targets.indexOf(sec) < 0) return null;
-    var r = sec.getBoundingClientRect();
-    return r.top < window.innerHeight && r.bottom > 0 ? sec.id : null;
-  }
-  function update() {
-    queued = false;
-    var h = document.documentElement.scrollHeight, id = targets[0].id;
-    // At the very bottom the sections near the end can't reach the line: light the one the reader jumped to if it
-    // is on screen, else the last one. Not when the whole page fits.
-    var bottom = h > window.innerHeight && Math.ceil(window.innerHeight + window.scrollY) >= h - 4;
-    for (var i = 0; i < targets.length; i++) { if (targets[i].getBoundingClientRect().top <= 100) id = targets[i].id; }
-    if (bottom) {
-      // only a jump to a section after the one at the line counts; an old jump the reader scrolled past doesn't
-      var jumped = hashSection(), line = id;
-      id = jumped && targets.indexOf(document.getElementById(jumped)) > targets.indexOf(document.getElementById(line))
-        ? jumped : targets[targets.length - 1].id;
+  'use strict';
+  // At the end of <body> it starts at once; anywhere earlier it waits for the page to be parsed.
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  function start() {
+    var menu = document.querySelector('[data-spy]') || document.querySelector('.toc');
+    if (!menu) return;
+    var sel = menu.getAttribute('data-spy') || 'a[href^="#"]';
+    var line = parseFloat(menu.getAttribute('data-spy-line'));
+    if (!(line >= 0)) line = 100;
+    var found;
+    try { found = [].slice.call(menu.querySelectorAll(sel)); } catch (err) { return; }   // a bad selector turns it off, quietly
+
+    function byId(raw) {   // an id as written, or as the address bar percent-encodes it
+      var el = document.getElementById(raw);
+      if (!el) { try { el = document.getElementById(decodeURIComponent(raw)); } catch (err) { el = null; } }
+      return el;
     }
-    if (id === current) return;
-    current = id;
-    links.forEach(function (a) {
-      var on = a.getAttribute('href') === '#' + id;
-      a.classList.toggle('active', on);
-      if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+    var pairs = [], targets = [];   // pairs: each taking-part link and its section; targets: the sections, in page order
+    found.forEach(function (a) {
+      var href = a.getAttribute('href') || '';
+      if (href.charAt(0) !== '#' || href.length < 2) return;
+      var t = byId(href.slice(1));
+      if (!t) return;
+      pairs.push({ a: a, t: t });
+      if (targets.indexOf(t) < 0) targets.push(t);
     });
+    if (!targets.length) return;
+    targets.sort(function (x, y) { return x.compareDocumentPosition(y) & 4 ? -1 : 1; });   // 4 = y follows x
+
+    // A section a search or filter has hidden (display: none, on itself or a parent) has no boxes; it is never lit.
+    function shown(t) { return t.getClientRects().length > 0; }
+
+    // The section the address bar points at (a menu click, Back/Forward or a shared link sets it), if it is on screen.
+    // The hash may name the section itself or anything inside it.
+    function hashSection(vis) {
+      var el = location.hash.length > 1 ? byId(location.hash.slice(1)) : null;
+      while (el && vis.indexOf(el) < 0) el = el.parentElement;
+      if (!el) return null;
+      var r = el.getBoundingClientRect();
+      return r.top < window.innerHeight && r.bottom > 0 ? el : null;
+    }
+
+    var current, queued = false;   // current starts undefined, so the first check always sets the links
+    function update() {
+      queued = false;
+      var vis = targets.filter(shown), cur = null;
+      if (vis.length) {
+        cur = vis[0];
+        for (var i = 0; i < vis.length; i++) { if (vis[i].getBoundingClientRect().top <= line) cur = vis[i]; }
+        // At the very bottom the sections near the end can't reach the line: light the one the reader jumped to if it
+        // is on screen, else the last one. Not when the whole page fits.
+        var h = document.documentElement.scrollHeight;
+        var bottom = h > window.innerHeight && Math.ceil(window.innerHeight + window.scrollY) >= h - 4;
+        if (bottom) {
+          // only a jump to a section after the one at the line counts; an old jump the reader scrolled past doesn't
+          var jumped = hashSection(vis);
+          cur = jumped && vis.indexOf(jumped) > vis.indexOf(cur) ? jumped : vis[vis.length - 1];
+        }
+      }
+      if (cur === current) return;
+      current = cur;
+      pairs.forEach(function (p) {
+        var on = p.t === cur;
+        p.a.classList.toggle('active', on);
+        if (on) p.a.setAttribute('aria-current', 'location'); else p.a.removeAttribute('aria-current');
+      });
+    }
+    function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+
+    window.addEventListener('hashchange', queue);
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    window.addEventListener('load', queue);
+    if ('ResizeObserver' in window) new ResizeObserver(queue).observe(document.body);
+    if ('MutationObserver' in window) {
+      var mo = new MutationObserver(queue);
+      targets.forEach(function (t) { mo.observe(t, { attributes: true, attributeFilter: ['hidden', 'class', 'style'] }); });
+    }
+    window.houseSpy = { refresh: queue };
+    update();
   }
-  function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
-  window.addEventListener('hashchange', queue);
-  window.addEventListener('scroll', queue, { passive: true });
-  window.addEventListener('resize', queue);
-  update();
 })();
 </script>
 </body>
