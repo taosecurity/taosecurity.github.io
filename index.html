@@ -133,7 +133,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">14 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-12-03 17:14 UTC</p>
+  <p class="eyebrow">14 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-12-03 23:57 UTC</p>
   <h1>Richard Presents Development Hub</h1>
   <p class="lede">These are free tools and references for Starfield players and modders.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> &middot; <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
@@ -147,10 +147,9 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </section>
 <section id="whats-new" class="cat" style="--h: 25">
   <h2>What's new</h2>
-  <p>These are the changes since the last update on 2026-12-01.</p>
+  <p>These are the changes since the last update on 2026-12-03.</p>
   <ul>
-    <li><strong>2026-12-03.</strong> <a href="#richards-mods"><strong>Richard is modding panel</strong></a>: The page now has a Richard is modding panel that links to Richard&#x27;s mods at Creations and Nexus Mods, and to Help Richard Help You.</li>
-    <li><strong>2026-12-03.</strong> <a href="https://taosecurity.github.io/starfield-help-richard-help-you/"><strong>Help Richard Help You</strong></a>: This new page explains how to collect your logs, load order and saves when one of Richard&#x27;s mods misbehaves, with or without his tools and with or without an AI assistant.</li>
+    <li><strong>2026-12-03.</strong> <a href="#tools"><strong>New tool releases</strong></a>: New versions of starfield-agent (0.2.2) and sf-mod-build (0.7.1) are out, and each card links to the new download.</li>
   </ul>
 </section>
 <section id="trends" class="cat" style="--h: 215">
@@ -332,7 +331,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It is a Claude Code plugin that gives an AI coding assistant twelve Starfield modding skills, such as starting, building, rebuilding and evaluating a mod, reading test logs and checking a release. Its guard hooks stop the assistant from writing into your game&#x27;s Data and saves folders or committing game code, and it adds a Papyrus lookup server.</p>
       <p class="use">Add it to Claude Code with two commands, then ask the assistant to set up, build or check your mod.</p>
       <div class="chips"><span class="chip">Claude Code plugin</span><span class="chip">12 skills</span><span class="chip">2 guard hooks</span><span class="chip">MIT</span></div>
-      <p class="meta">version 0.2.1 &middot; released 2026-11-23 &middot; <a href="https://github.com/taosecurity/starfield-agent/releases/tag/v0.2.1" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.2.2 &middot; released 2026-12-03 &middot; <a href="https://github.com/taosecurity/starfield-agent/releases/tag/v0.2.2" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-log-collector">
@@ -348,7 +347,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It builds a Starfield mod from one project file, sfmod.json, with one command. It compiles the mod&#x27;s Papyrus scripts with your Creation Kit&#x27;s compiler (never with -release, so the logging stays), runs the mod&#x27;s Mutagen builder to write the plugin, packs the scripts and the mod&#x27;s own art into BA2 archives with Archive2 (with Xbox archives for Creations), writes a zip that gives the same bytes every time and runs the sf-mod-check release check on it. A dotnet new template makes a starter mod that builds as is.</p>
       <p class="use">Make a starter mod with dotnet new sfmod, then run sf-mod-build build in its folder.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">.NET 9</span><span class="chip">GPL-3.0</span></div>
-      <p class="meta">version 0.7.0 &middot; released 2026-12-01 &middot; <a href="https://github.com/taosecurity/sf-mod-build/releases/tag/v0.7.0" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.7.1 &middot; released 2026-12-03 &middot; <a href="https://github.com/taosecurity/sf-mod-build/releases/tag/v0.7.1" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-load-order">
@@ -454,7 +453,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
-     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). The hub uses
+     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). A page can use
                            a.sec so the indented card links never light up.
      data-spy-line="100"   how far from the top of the window, in px, a section's top must reach to count as
                            "in view" (default 100). Keep it larger than the sections' scroll-margin-top, so a
