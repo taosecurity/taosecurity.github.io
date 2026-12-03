@@ -53,6 +53,11 @@ section.cat { background: hsl(var(--h) var(--tint-s) var(--tint-l)); border: 1px
   border-radius: 14px; padding: 16px 18px 18px; }
 section.cat > h2 { padding-bottom: 6px; border-bottom: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
 section.cat ul { margin: 0; padding-left: 1.25em; display: grid; gap: 6px; }
+/* Richard is modding panel: hue 350, with a brighter rose in the dark theme. */
+section.mods { --h: 350; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) section.mods {
+  --tint-s: 42%; --tint-l: 24%; --tint-bd-s: 38%; --tint-bd-l: 35%; } }
+:root[data-theme="dark"] section.mods { --tint-s: 42%; --tint-l: 24%; --tint-bd-s: 38%; --tint-bd-l: 35%; }
 li::marker { color: var(--muted); }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 12px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid hsl(var(--h) 60% 62%);
@@ -128,15 +133,23 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">14 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-12-03 15:18 UTC</p>
+  <p class="eyebrow">14 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-12-03 15:58 UTC</p>
   <h1>Richard Presents Development Hub</h1>
   <p class="lede">These are free tools and references for Starfield players and modders.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> &middot; <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
 </header>
+<section id="richards-mods" class="cat mods" style="--h: 350">
+  <h2>Richard is modding</h2>
+  <ul>
+    <li>Try Richard's mods at <a href="https://creations.bethesda.net/en/starfield/all?author_displayname=taosecurity">Creations</a> and <a href="https://www.nexusmods.com/profile/taosecurity/mods">Nexus Mods</a>.</li>
+    <li>Need help with Richard's mods? Visit <a href="https://taosecurity.github.io/starfield-help-richard-help-you/">Help Richard Help You</a>.</li>
+  </ul>
+</section>
 <section id="whats-new" class="cat" style="--h: 25">
   <h2>What's new</h2>
   <p>These are the changes since the last update on 2026-12-01.</p>
   <ul>
+    <li><strong>2026-12-03.</strong> <a href="#richards-mods"><strong>Richard is modding panel</strong></a>: The page now has a Richard is modding panel that links to Richard&#x27;s mods at Creations and Nexus Mods, and to Help Richard Help You.</li>
     <li><strong>2026-12-03.</strong> <a href="https://taosecurity.github.io/starfield-help-richard-help-you/"><strong>Help Richard Help You</strong></a>: This new page explains how to collect your logs, load order and saves when one of Richard&#x27;s mods misbehaves, with or without his tools and with or without an AI assistant.</li>
   </ul>
 </section>
