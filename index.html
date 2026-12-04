@@ -133,7 +133,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">14 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-12-03 23:57 UTC</p>
+  <p class="eyebrow">14 sites &middot; 17 tools &middot; Starfield 1.16.244.0 &middot; built 2026-12-04 15:19 UTC</p>
   <h1>Richard Presents Development Hub</h1>
   <p class="lede">These are free tools and references for Starfield players and modders.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> &middot; <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
@@ -149,7 +149,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
   <h2>What's new</h2>
   <p>These are the changes since the last update on 2026-12-03.</p>
   <ul>
-    <li><strong>2026-12-03.</strong> <a href="#tools"><strong>New tool releases</strong></a>: New versions of starfield-agent (0.2.2) and sf-mod-build (0.7.1) are out, and each card links to the new download.</li>
+    <li><strong>2026-12-04.</strong> <a href="#tools"><strong>New tool releases</strong></a>: New versions of sf-mod-check (0.30.0), sf-mod-build (0.7.2) and sf-load-order (0.4.1) are out, and each card links to the new download.</li>
   </ul>
 </section>
 <section id="trends" class="cat" style="--h: 215">
@@ -291,7 +291,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It checks a Starfield plugin (.esm) for problems that break it in the game: broken links, FormIDs out of range, bad headers, scenes, conditions, deleted and identical-to-master records. After each kind of problem it says how to fix it in xEdit or the Creation Kit. Its release command checks a finished mod zip before you upload it (with a profile for Bethesda Creations since 0.10.0), and its triage command looks over a mod you downloaded, offline, and lists what is worth a look. Since 0.11.0 its diff command compares two versions of a plugin or mod and says what really changed, apart from resave noise. It was called sfmodcheck until 0.8.0.</p>
       <p class="use">Drop your plugin on sf-mod-check.exe before you play, run sf-mod-check release on your zip before you upload it, and run sf-mod-check triage on a mod you downloaded before you install it. When a mod updates, run sf-mod-check diff on the old and new zips.</p>
       <div class="chips"><span class="chip">Windows exe</span><span class="chip">dotnet tool</span><span class="chip">15 checks</span><span class="chip">release command</span><span class="chip">triage command</span><span class="chip">diff command</span></div>
-      <p class="meta">version 0.29.0 &middot; released 2026-12-01 &middot; <a href="https://github.com/taosecurity/sf-mod-check/releases/tag/v0.29.0" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.30.0 &middot; released 2026-12-04 &middot; <a href="https://github.com/taosecurity/sf-mod-check/releases/tag/v0.30.0" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="papyrus-log-check">
@@ -347,7 +347,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It builds a Starfield mod from one project file, sfmod.json, with one command. It compiles the mod&#x27;s Papyrus scripts with your Creation Kit&#x27;s compiler (never with -release, so the logging stays), runs the mod&#x27;s Mutagen builder to write the plugin, packs the scripts and the mod&#x27;s own art into BA2 archives with Archive2 (with Xbox archives for Creations), writes a zip that gives the same bytes every time and runs the sf-mod-check release check on it. A dotnet new template makes a starter mod that builds as is.</p>
       <p class="use">Make a starter mod with dotnet new sfmod, then run sf-mod-build build in its folder.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">.NET 9</span><span class="chip">GPL-3.0</span></div>
-      <p class="meta">version 0.7.1 &middot; released 2026-12-03 &middot; <a href="https://github.com/taosecurity/sf-mod-build/releases/tag/v0.7.1" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.7.2 &middot; released 2026-12-04 &middot; <a href="https://github.com/taosecurity/sf-mod-build/releases/tag/v0.7.2" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-load-order">
@@ -355,7 +355,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It checks your Starfield load order before you play. It reads the game&#x27;s Plugins.txt, a Mod Organizer 2 profile or a file exported from Vortex&#x27;s Load Order page, and reports masters in the wrong order, missing files, patches built for an older version of a mod, known clashes from your LOOT masterlist, and archive and loose-file overlap. With sf-mod-check installed it also finds record conflicts. Then it suggests a better order and writes plugins.txt, MO2&#x27;s loadorder.txt and a file for Vortex&#x27;s Import button.</p>
       <p class="use">Unzip the release and run sf-load-order.cmd in that folder, then open the report.html it writes.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">reads only</span><span class="chip">Python 3.9+</span><span class="chip">GPL-3.0</span></div>
-      <p class="meta">version 0.4.0 &middot; released 2026-11-29 &middot; <a href="https://github.com/taosecurity/sf-load-order/releases/tag/v0.4.0" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.4.1 &middot; released 2026-12-04 &middot; <a href="https://github.com/taosecurity/sf-load-order/releases/tag/v0.4.1" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-save-reader">
