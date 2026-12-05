@@ -10,12 +10,38 @@
 
 ## Data sets
 
-- [Starfield Console Commands data README](https://taosecurity.github.io/starfield-console-commands/data/README.md): It explains every field in these data sets: commands.
-- [Starfield Item IDs data README](https://taosecurity.github.io/starfield-item-ids/data/README.md): It explains every field in these data sets: items.
-- [Starfield Locations data README](https://taosecurity.github.io/starfield-locations/data/README.md): It explains every field in these data sets: locations, other-cells.
-- [Starfield Game Settings data README](https://taosecurity.github.io/starfield-game-settings/data/README.md): It explains every field in these data sets: creation-kit-settings, game-settings, ini-settings.
-- [Starfield Globals and Quests data README](https://taosecurity.github.io/starfield-globals-quests/data/README.md): It explains every field in these data sets: globals, quest-stages, quests.
-- [Starfield Record Types data README](https://taosecurity.github.io/starfield-record-types/data/README.md): It explains every field in these data sets: addon-record-types, field-codes, record-types.
+- [Starfield Console Commands data README](https://taosecurity.github.io/starfield-console-commands/data/README.md): It explains every field of the data files below.
+  - [Commands JSON](https://taosecurity.github.io/starfield-console-commands/data/commands.json): This JSON file has 1,526 rows.
+  - [Commands CSV](https://taosecurity.github.io/starfield-console-commands/data/commands.csv): This CSV file has 1,526 rows.
+- [Starfield Item IDs data README](https://taosecurity.github.io/starfield-item-ids/data/README.md): It explains every field of the data files below.
+  - [Items JSON](https://taosecurity.github.io/starfield-item-ids/data/items.json): This JSON file has 6,019 rows.
+  - [Items CSV](https://taosecurity.github.io/starfield-item-ids/data/items.csv): This CSV file has 6,019 rows.
+- [Starfield Locations data README](https://taosecurity.github.io/starfield-locations/data/README.md): It explains every field of the data files below.
+  - [Locations JSON](https://taosecurity.github.io/starfield-locations/data/locations.json): This JSON file has 1,118 rows.
+  - [Locations CSV](https://taosecurity.github.io/starfield-locations/data/locations.csv): This CSV file has 1,118 rows.
+  - [Other cells JSON](https://taosecurity.github.io/starfield-locations/data/other-cells.json): This JSON file has 632 rows.
+  - [Other cells CSV](https://taosecurity.github.io/starfield-locations/data/other-cells.csv): This CSV file has 632 rows.
+- [Starfield Game Settings data README](https://taosecurity.github.io/starfield-game-settings/data/README.md): It explains every field of the data files below.
+  - [Creation Kit settings JSON](https://taosecurity.github.io/starfield-game-settings/data/creation-kit-settings.json): This JSON file has 3,781 rows.
+  - [Creation Kit settings CSV](https://taosecurity.github.io/starfield-game-settings/data/creation-kit-settings.csv): This CSV file has 3,781 rows.
+  - [Game settings JSON](https://taosecurity.github.io/starfield-game-settings/data/game-settings.json): This JSON file has 6,834 rows.
+  - [Game settings CSV](https://taosecurity.github.io/starfield-game-settings/data/game-settings.csv): This CSV file has 6,834 rows.
+  - [INI settings JSON](https://taosecurity.github.io/starfield-game-settings/data/ini-settings.json): This JSON file has 4,923 rows.
+  - [INI settings CSV](https://taosecurity.github.io/starfield-game-settings/data/ini-settings.csv): This CSV file has 4,923 rows.
+- [Starfield Globals and Quests data README](https://taosecurity.github.io/starfield-globals-quests/data/README.md): It explains every field of the data files below.
+  - [Globals JSON](https://taosecurity.github.io/starfield-globals-quests/data/globals.json): This JSON file has 3,711 rows.
+  - [Globals CSV](https://taosecurity.github.io/starfield-globals-quests/data/globals.csv): This CSV file has 3,711 rows.
+  - [Quest stages JSON](https://taosecurity.github.io/starfield-globals-quests/data/quest-stages.json): This JSON file has 20,688 rows.
+  - [Quest stages CSV](https://taosecurity.github.io/starfield-globals-quests/data/quest-stages.csv): This CSV file has 20,688 rows.
+  - [Quests JSON](https://taosecurity.github.io/starfield-globals-quests/data/quests.json): This JSON file has 2,727 rows.
+  - [Quests CSV](https://taosecurity.github.io/starfield-globals-quests/data/quests.csv): This CSV file has 2,727 rows.
+- [Starfield Record Types data README](https://taosecurity.github.io/starfield-record-types/data/README.md): It explains every field of the data files below.
+  - [Add-on record types JSON](https://taosecurity.github.io/starfield-record-types/data/addon-record-types.json): This JSON file has 6 rows.
+  - [Add-on record types CSV](https://taosecurity.github.io/starfield-record-types/data/addon-record-types.csv): This CSV file has 6 rows.
+  - [Field codes JSON](https://taosecurity.github.io/starfield-record-types/data/field-codes.json): This JSON file has 33 rows.
+  - [Field codes CSV](https://taosecurity.github.io/starfield-record-types/data/field-codes.csv): This CSV file has 33 rows.
+  - [Record types JSON](https://taosecurity.github.io/starfield-record-types/data/record-types.json): This JSON file has 180 rows.
+  - [Record types CSV](https://taosecurity.github.io/starfield-record-types/data/record-types.csv): This CSV file has 180 rows.
 
 ## Notes
 

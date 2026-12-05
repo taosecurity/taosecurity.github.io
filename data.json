@@ -1,5 +1,5 @@
 {
- "about": "Every Starfield reference site on this hub offers its data as JSON and CSV files. Each JSON file is one object with the keys game_version, generated, source, fields (one sentence per field) and rows. Each CSV file holds the same rows with a header row. Each site's README.md explains every field.",
+ "about": "Some of the Starfield reference sites on this hub offer their data as JSON and CSV files. Each JSON file is one object with the keys game_version, generated, source, fields (one sentence per field) and rows. Each CSV file holds the same rows with a header row. Each site's README.md explains every field.",
  "hub": "https://taosecurity.github.io/",
  "llms_txt": "https://taosecurity.github.io/llms.txt",
  "generated": "2026-12-05",
