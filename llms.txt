@@ -1,0 +1,24 @@
+# Richard Presents Development Hub
+
+> This hub links free tools and references for Starfield players and modders. Its reference sites offer their data as JSON and CSV files, so that scripts and AI tools can read FormIDs, console commands, settings, quests, locations and record types without scraping a web page.
+
+## Where to start
+
+- [data.json](https://taosecurity.github.io/data.json): This file lists every data file on every reference site, with its format, row count and game version.
+- Each JSON data file is one object with the keys game_version, generated, source, fields and rows. The fields key explains every field in one sentence.
+- Each CSV data file holds the same rows, with a header row.
+
+## Data sets
+
+- [Starfield Console Commands data README](https://taosecurity.github.io/starfield-console-commands/data/README.md): It explains every field in these data sets: commands.
+- [Starfield Item IDs data README](https://taosecurity.github.io/starfield-item-ids/data/README.md): It explains every field in these data sets: items.
+- [Starfield Locations data README](https://taosecurity.github.io/starfield-locations/data/README.md): It explains every field in these data sets: locations, other-cells.
+- [Starfield Game Settings data README](https://taosecurity.github.io/starfield-game-settings/data/README.md): It explains every field in these data sets: creation-kit-settings, game-settings, ini-settings.
+- [Starfield Globals and Quests data README](https://taosecurity.github.io/starfield-globals-quests/data/README.md): It explains every field in these data sets: globals, quest-stages, quests.
+- [Starfield Record Types data README](https://taosecurity.github.io/starfield-record-types/data/README.md): It explains every field in these data sets: addon-record-types, field-codes, record-types.
+
+## Notes
+
+- The data was read from the Steam copy of the game, and each site's README says which game version.
+- The sites are unofficial and are not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.
+- The files contain names, IDs, settings and counts only. They contain no game code.

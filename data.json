@@ -1,0 +1,294 @@
+{
+ "about": "Every Starfield reference site on this hub offers its data as JSON and CSV files. Each JSON file is one object with the keys game_version, generated, source, fields (one sentence per field) and rows. Each CSV file holds the same rows with a header row. Each site's README.md explains every field.",
+ "hub": "https://taosecurity.github.io/",
+ "llms_txt": "https://taosecurity.github.io/llms.txt",
+ "generated": "2026-12-05",
+ "sites": [
+  {
+   "title": "Starfield Console Commands",
+   "page": "https://taosecurity.github.io/starfield-console-commands/",
+   "game_version": "1.16.244.0",
+   "readme": "https://taosecurity.github.io/starfield-console-commands/data/README.md",
+   "files": [
+    {
+     "label": "Commands JSON",
+     "url": "https://taosecurity.github.io/starfield-console-commands/data/commands.json",
+     "format": "JSON",
+     "dataset": "commands",
+     "rows": 1526,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Commands CSV",
+     "url": "https://taosecurity.github.io/starfield-console-commands/data/commands.csv",
+     "format": "CSV",
+     "dataset": "commands",
+     "rows": 1526,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "README",
+     "url": "https://taosecurity.github.io/starfield-console-commands/data/README.md",
+     "format": "Markdown"
+    }
+   ]
+  },
+  {
+   "title": "Starfield Item IDs",
+   "page": "https://taosecurity.github.io/starfield-item-ids/",
+   "game_version": "1.16.244.0",
+   "readme": "https://taosecurity.github.io/starfield-item-ids/data/README.md",
+   "files": [
+    {
+     "label": "Items JSON",
+     "url": "https://taosecurity.github.io/starfield-item-ids/data/items.json",
+     "format": "JSON",
+     "dataset": "items",
+     "rows": 6019,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Items CSV",
+     "url": "https://taosecurity.github.io/starfield-item-ids/data/items.csv",
+     "format": "CSV",
+     "dataset": "items",
+     "rows": 6019,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "README",
+     "url": "https://taosecurity.github.io/starfield-item-ids/data/README.md",
+     "format": "Markdown"
+    }
+   ]
+  },
+  {
+   "title": "Starfield Locations",
+   "page": "https://taosecurity.github.io/starfield-locations/",
+   "game_version": "1.16.244.0",
+   "readme": "https://taosecurity.github.io/starfield-locations/data/README.md",
+   "files": [
+    {
+     "label": "Locations JSON",
+     "url": "https://taosecurity.github.io/starfield-locations/data/locations.json",
+     "format": "JSON",
+     "dataset": "locations",
+     "rows": 1118,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Locations CSV",
+     "url": "https://taosecurity.github.io/starfield-locations/data/locations.csv",
+     "format": "CSV",
+     "dataset": "locations",
+     "rows": 1118,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Other cells JSON",
+     "url": "https://taosecurity.github.io/starfield-locations/data/other-cells.json",
+     "format": "JSON",
+     "dataset": "other-cells",
+     "rows": 632,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Other cells CSV",
+     "url": "https://taosecurity.github.io/starfield-locations/data/other-cells.csv",
+     "format": "CSV",
+     "dataset": "other-cells",
+     "rows": 632,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "README",
+     "url": "https://taosecurity.github.io/starfield-locations/data/README.md",
+     "format": "Markdown"
+    }
+   ]
+  },
+  {
+   "title": "Starfield Game Settings",
+   "page": "https://taosecurity.github.io/starfield-game-settings/",
+   "game_version": "1.16.244.0",
+   "readme": "https://taosecurity.github.io/starfield-game-settings/data/README.md",
+   "files": [
+    {
+     "label": "Creation Kit settings JSON",
+     "url": "https://taosecurity.github.io/starfield-game-settings/data/creation-kit-settings.json",
+     "format": "JSON",
+     "dataset": "creation-kit-settings",
+     "rows": 3781,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Creation Kit settings CSV",
+     "url": "https://taosecurity.github.io/starfield-game-settings/data/creation-kit-settings.csv",
+     "format": "CSV",
+     "dataset": "creation-kit-settings",
+     "rows": 3781,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Game settings JSON",
+     "url": "https://taosecurity.github.io/starfield-game-settings/data/game-settings.json",
+     "format": "JSON",
+     "dataset": "game-settings",
+     "rows": 6834,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Game settings CSV",
+     "url": "https://taosecurity.github.io/starfield-game-settings/data/game-settings.csv",
+     "format": "CSV",
+     "dataset": "game-settings",
+     "rows": 6834,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "INI settings JSON",
+     "url": "https://taosecurity.github.io/starfield-game-settings/data/ini-settings.json",
+     "format": "JSON",
+     "dataset": "ini-settings",
+     "rows": 4923,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "INI settings CSV",
+     "url": "https://taosecurity.github.io/starfield-game-settings/data/ini-settings.csv",
+     "format": "CSV",
+     "dataset": "ini-settings",
+     "rows": 4923,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "README",
+     "url": "https://taosecurity.github.io/starfield-game-settings/data/README.md",
+     "format": "Markdown"
+    }
+   ]
+  },
+  {
+   "title": "Starfield Globals and Quests",
+   "page": "https://taosecurity.github.io/starfield-globals-quests/",
+   "game_version": "1.16.244.0",
+   "readme": "https://taosecurity.github.io/starfield-globals-quests/data/README.md",
+   "files": [
+    {
+     "label": "Globals JSON",
+     "url": "https://taosecurity.github.io/starfield-globals-quests/data/globals.json",
+     "format": "JSON",
+     "dataset": "globals",
+     "rows": 3711,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Globals CSV",
+     "url": "https://taosecurity.github.io/starfield-globals-quests/data/globals.csv",
+     "format": "CSV",
+     "dataset": "globals",
+     "rows": 3711,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Quest stages JSON",
+     "url": "https://taosecurity.github.io/starfield-globals-quests/data/quest-stages.json",
+     "format": "JSON",
+     "dataset": "quest-stages",
+     "rows": 20688,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Quest stages CSV",
+     "url": "https://taosecurity.github.io/starfield-globals-quests/data/quest-stages.csv",
+     "format": "CSV",
+     "dataset": "quest-stages",
+     "rows": 20688,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Quests JSON",
+     "url": "https://taosecurity.github.io/starfield-globals-quests/data/quests.json",
+     "format": "JSON",
+     "dataset": "quests",
+     "rows": 2727,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Quests CSV",
+     "url": "https://taosecurity.github.io/starfield-globals-quests/data/quests.csv",
+     "format": "CSV",
+     "dataset": "quests",
+     "rows": 2727,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "README",
+     "url": "https://taosecurity.github.io/starfield-globals-quests/data/README.md",
+     "format": "Markdown"
+    }
+   ]
+  },
+  {
+   "title": "Starfield Record Types",
+   "page": "https://taosecurity.github.io/starfield-record-types/",
+   "game_version": "1.16.244.0",
+   "readme": "https://taosecurity.github.io/starfield-record-types/data/README.md",
+   "files": [
+    {
+     "label": "Add-on record types JSON",
+     "url": "https://taosecurity.github.io/starfield-record-types/data/addon-record-types.json",
+     "format": "JSON",
+     "dataset": "addon-record-types",
+     "rows": 6,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Add-on record types CSV",
+     "url": "https://taosecurity.github.io/starfield-record-types/data/addon-record-types.csv",
+     "format": "CSV",
+     "dataset": "addon-record-types",
+     "rows": 6,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Field codes JSON",
+     "url": "https://taosecurity.github.io/starfield-record-types/data/field-codes.json",
+     "format": "JSON",
+     "dataset": "field-codes",
+     "rows": 33,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Field codes CSV",
+     "url": "https://taosecurity.github.io/starfield-record-types/data/field-codes.csv",
+     "format": "CSV",
+     "dataset": "field-codes",
+     "rows": 33,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Record types JSON",
+     "url": "https://taosecurity.github.io/starfield-record-types/data/record-types.json",
+     "format": "JSON",
+     "dataset": "record-types",
+     "rows": 180,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "Record types CSV",
+     "url": "https://taosecurity.github.io/starfield-record-types/data/record-types.csv",
+     "format": "CSV",
+     "dataset": "record-types",
+     "rows": 180,
+     "game_version": "1.16.244.0"
+    },
+    {
+     "label": "README",
+     "url": "https://taosecurity.github.io/starfield-record-types/data/README.md",
+     "format": "Markdown"
+    }
+   ]
+  }
+ ]
+}
