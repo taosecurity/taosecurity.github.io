@@ -34,7 +34,7 @@ What's new: see the top of the [live page](https://taosecurity.github.io/).
 - [Starfield Record Types](https://taosecurity.github.io/starfield-record-types/) is a plain-English guide to every record type in Starfield.esm.
 - [Starfield Version History](https://taosecurity.github.io/starfield-version-history/) lists every Starfield version, with its date, highlights and patch notes.
 
-**Help and Investigations:**
+**Help and investigations:**
 
 - [Starfield Creations Upload Walkthrough](https://taosecurity.github.io/starfield-creations-upload/) walks through one real upload of a finished plugin to Bethesda Creations, with every screen.
 - [Scene Hunt: The Kneeling Mourner](https://taosecurity.github.io/starfield-scene-hunt/) traces a scene a player saw in the game to the mod that adds it, step by step.
