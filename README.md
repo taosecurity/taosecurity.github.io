@@ -34,9 +34,14 @@ What's new: see the top of the [live page](https://taosecurity.github.io/).
 - [Starfield Record Types](https://taosecurity.github.io/starfield-record-types/) is a plain-English guide to every record type in Starfield.esm.
 - [Starfield Version History](https://taosecurity.github.io/starfield-version-history/) lists every Starfield version, with its date, highlights and patch notes.
 
-**Worked examples:**
+**Help and Investigations:**
 
+- [Starfield Creations Upload Walkthrough](https://taosecurity.github.io/starfield-creations-upload/) walks through one real upload of a finished plugin to Bethesda Creations, with every screen.
 - [Scene Hunt: The Kneeling Mourner](https://taosecurity.github.io/starfield-scene-hunt/) traces a scene a player saw in the game to the mod that adds it, step by step.
+- [Load Order Facts: Plugins.txt and Creations](https://taosecurity.github.io/starfield-load-order-facts/) tests the claim that Vortex mods and Creations have separate load orders.
+- [Using Richard's Public Modding Tools](https://taosecurity.github.io/starfield-pmt-guide/) shows how to check, patch, build, test and release mods with the public modding tools.
+- [Help Richard Help You](https://taosecurity.github.io/starfield-help-richard-help-you/) explains how to collect your logs, load order and saves when one of Richard's mods misbehaves.
+- [Starfield Bug-Fix Patches Compared](https://taosecurity.github.io/starfield-bug-fix-patches/) compares the Unofficial Starfield Patch and the Starfield Community Patch fix by fix.
 
 **Modding tools**, each with its own GitHub page and download:
 
