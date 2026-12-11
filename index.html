@@ -135,7 +135,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">16 sites &middot; 17 tools &middot; Starfield 1.16.244, 1.16.244.0 &middot; built 2026-12-08 22:35 UTC</p>
+  <p class="eyebrow">16 sites &middot; 17 tools &middot; Starfield 1.16.244, 1.16.244.0 &middot; built 2026-12-11 00:11 UTC</p>
   <h1>Richard Presents Development Hub</h1>
   <p class="lede">These are free tools and references for Starfield players and modders.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> &middot; <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
@@ -150,13 +150,14 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 <section id="whats-new" class="cat" style="--h: 25">
   <h2>What's new</h2>
   <ul>
+    <li><strong>2026-12-10.</strong> <a href="#tools"><strong>New tool releases</strong></a>: New versions of sf-mod-check (0.31.0), papyrus-log-check (0.5.1), sf-cut-check (0.2.2), starfield-agent (0.3.0), sf-log-collector (2.2.0), sf-mod-build (0.8.0), sf-load-order (0.4.2), sf-save-reader (0.2.0), sf-save-health (0.7.5), sf-papyrus-ref (0.2.5) and sf-patch-day (0.5.4) are out, and each card links to the new download.</li>
     <li><strong>2026-12-08.</strong> <a href="#tools"><strong>New tool releases</strong></a>: A new version of BuildKit (0.7.0) is out, and its card links to the new download.</li>
     <li><strong>2026-12-08.</strong> <a href="https://taosecurity.github.io/starfield-how-we-built-scaled-citadel/"><strong>How We Built Visit the Scaled Citadel</strong></a>: A new page tells how the mod Visit the Scaled Citadel was designed, built, tested and released with an AI agent and the public modding tools, with screenshots, level maps and the mistakes.</li>
-    <li><strong>2026-12-08.</strong> <a href="https://taosecurity.github.io/starfield-bug-fix-patches/"><strong>Starfield Bug-Fix Patches Compared</strong></a>: A new page compares the Unofficial Starfield Patch and the Starfield Community Patch fix by fix, and the Worked examples group is now called Help and investigations.</li>
   </ul>
   <details class="news-older">
-    <summary style="cursor: pointer; color: var(--muted)">Earlier changes (57)</summary>
+    <summary style="cursor: pointer; color: var(--muted)">Earlier changes (58)</summary>
     <ul>
+      <li><strong>2026-12-08.</strong> <a href="https://taosecurity.github.io/starfield-bug-fix-patches/"><strong>Starfield Bug-Fix Patches Compared</strong></a>: A new page compares the Unofficial Starfield Patch and the Starfield Community Patch fix by fix, and the Worked examples group is now called Help and investigations.</li>
       <li><strong>2026-12-05.</strong> <a href="#reference"><strong>Data files for scripts and AI tools</strong></a>: Six of the reference sites now offer their data as JSON and CSV files for scripts and AI tools.</li>
       <li><strong>2026-12-04.</strong> <a href="#tools"><strong>New tool releases</strong></a>: New versions of sf-mod-check (0.30.0), sf-mod-build (0.7.2) and sf-load-order (0.4.1) are out, and each card links to the new download.</li>
       <li><strong>2026-12-03.</strong> <a href="#tools"><strong>New tool releases</strong></a>: New versions of starfield-agent (0.2.2) and sf-mod-build (0.7.1) are out, and each card links to the new download.</li>
@@ -378,7 +379,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It checks a Starfield plugin (.esm) for problems that break it in the game: broken links, FormIDs out of range, bad headers, scenes, conditions, deleted and identical-to-master records. After each kind of problem it says how to fix it in xEdit or the Creation Kit. Its release command checks a finished mod zip before you upload it (with a profile for Bethesda Creations since 0.10.0), and its triage command looks over a mod you downloaded, offline, and lists what is worth a look. Since 0.11.0 its diff command compares two versions of a plugin or mod and says what really changed, apart from resave noise. It was called sfmodcheck until 0.8.0.</p>
       <p class="use">Drop your plugin on sf-mod-check.exe before you play, run sf-mod-check release on your zip before you upload it, and run sf-mod-check triage on a mod you downloaded before you install it. When a mod updates, run sf-mod-check diff on the old and new zips.</p>
       <div class="chips"><span class="chip">Windows exe</span><span class="chip">dotnet tool</span><span class="chip">15 checks</span><span class="chip">release command</span><span class="chip">triage command</span><span class="chip">diff command</span></div>
-      <p class="meta">version 0.30.0 &middot; released 2026-12-04 &middot; <a href="https://github.com/taosecurity/sf-mod-check/releases/tag/v0.30.0" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.31.0 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-mod-check/releases/tag/v0.31.0" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="papyrus-log-check">
@@ -386,7 +387,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It reads a Starfield Papyrus log and checks it against a rule file for your mod, so each expected log line is reported as PASS, FAIL or NOT SEEN. Since 0.4.0 a starter rule pack explains the game&#x27;s own Papyrus error and warning lines in plain words.</p>
       <p class="use">Check after a test session that your mod&#x27;s scripts did what they should.</p>
       <div class="chips"><span class="chip">Python 3.9+</span><span class="chip">no extra packages</span></div>
-      <p class="meta">version 0.5.0 &middot; released 2026-11-27 &middot; <a href="https://github.com/taosecurity/papyrus-log-check/releases/tag/v0.5.0" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.5.1 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/papyrus-log-check/releases/tag/v0.5.1" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="buildkit">
@@ -402,7 +403,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It finds what Starfield never uses: cut weapons, quests nothing starts, dialogue nobody says and items in lists nothing hands out. For each one it shows the chain of records behind the answer. Mod authors can also point it at their own plugin to find records the mod adds but never uses.</p>
       <p class="use">Run a scan to see the cut content, or check your own plugin for leftovers.</p>
       <div class="chips"><span class="chip">Windows exe</span><span class="chip">reads only</span></div>
-      <p class="meta">version 0.2.1 &middot; released 2026-11-27 &middot; <a href="https://github.com/taosecurity/sf-cut-check/releases/tag/v0.2.1" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.2.2 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-cut-check/releases/tag/v0.2.2" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-pex-tools">
@@ -418,7 +419,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It is a Claude Code plugin that gives an AI coding assistant twelve Starfield modding skills, such as starting, building, rebuilding and evaluating a mod, reading test logs and checking a release. Its guard hooks stop the assistant from writing into your game&#x27;s Data and saves folders or committing game code, and it adds a Papyrus lookup server.</p>
       <p class="use">Add it to Claude Code with two commands, then ask the assistant to set up, build or check your mod.</p>
       <div class="chips"><span class="chip">Claude Code plugin</span><span class="chip">12 skills</span><span class="chip">2 guard hooks</span><span class="chip">MIT</span></div>
-      <p class="meta">version 0.2.2 &middot; released 2026-12-03 &middot; <a href="https://github.com/taosecurity/starfield-agent/releases/tag/v0.2.2" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.3.0 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/starfield-agent/releases/tag/v0.3.0" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-log-collector">
@@ -426,7 +427,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It gathers the logs a mod author asks for after a bug into one zip with a double-click: Papyrus, SFSE and crash logs, your INIs, plugins.txt, mod settings, new screenshots and Windows crash events, plus saves if you ask. Each run picks up only what changed since the last one. It works with Steam, Game Pass, Vortex and Mod Organizer 2.</p>
       <p class="use">Quit the game after the bug, double-click the collector and attach the zip to your bug report.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">reads only</span><span class="chip">MIT</span></div>
-      <p class="meta">version 2.1.0 &middot; released 2026-11-24 &middot; <a href="https://github.com/taosecurity/sf-log-collector/releases/tag/v2.1.0" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 2.2.0 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-log-collector/releases/tag/v2.2.0" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-mod-build">
@@ -434,7 +435,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It builds a Starfield mod from one project file, sfmod.json, with one command. It compiles the mod&#x27;s Papyrus scripts with your Creation Kit&#x27;s compiler (never with -release, so the logging stays), runs the mod&#x27;s Mutagen builder to write the plugin, packs the scripts and the mod&#x27;s own art into BA2 archives with Archive2 (with Xbox archives for Creations), writes a zip that gives the same bytes every time and runs the sf-mod-check release check on it. A dotnet new template makes a starter mod that builds as is.</p>
       <p class="use">Make a starter mod with dotnet new sfmod, then run sf-mod-build build in its folder.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">.NET 9</span><span class="chip">GPL-3.0</span></div>
-      <p class="meta">version 0.7.2 &middot; released 2026-12-04 &middot; <a href="https://github.com/taosecurity/sf-mod-build/releases/tag/v0.7.2" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.8.0 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-mod-build/releases/tag/v0.8.0" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-load-order">
@@ -442,7 +443,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It checks your Starfield load order before you play. It reads the game&#x27;s Plugins.txt, a Mod Organizer 2 profile or a file exported from Vortex&#x27;s Load Order page, and reports masters in the wrong order, missing files, patches built for an older version of a mod, known clashes from your LOOT masterlist, and archive and loose-file overlap. With sf-mod-check installed it also finds record conflicts. Then it suggests a better order and writes plugins.txt, MO2&#x27;s loadorder.txt and a file for Vortex&#x27;s Import button.</p>
       <p class="use">Unzip the release and run sf-load-order.cmd in that folder, then open the report.html it writes.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">reads only</span><span class="chip">Python 3.9+</span><span class="chip">GPL-3.0</span></div>
-      <p class="meta">version 0.4.1 &middot; released 2026-12-04 &middot; <a href="https://github.com/taosecurity/sf-load-order/releases/tag/v0.4.1" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.4.2 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-load-order/releases/tag/v0.4.2" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-save-reader">
@@ -450,7 +451,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It reads a Starfield save (.sfs) and shows what is in it: the character, the game version, every plugin the save depends on, and the state of every quest (running or stopped, current stage, stages done and objectives). Point it at your Data folder and it names the quests from the game&#x27;s plugins and your mods. It can also list a mod&#x27;s change records, compare two saves and hide the player name for bug reports.</p>
       <p class="use">Run sf-save-reader quests on a save with --data to see where each quest stands, or dump to see the plugins the save needs.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">.NET 9</span><span class="chip">reads only</span><span class="chip">MIT</span></div>
-      <p class="meta">version 0.1.3 &middot; released 2026-11-20 &middot; <a href="https://github.com/taosecurity/sf-save-reader/releases/tag/v0.1.3" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.2.0 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-save-reader/releases/tag/v0.2.0" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-save-health">
@@ -458,7 +459,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It checks a Starfield save against the mods you have installed now and tells you what looks broken: plugins the save needs that are gone, data removed mods left behind, forms a mod update removed, quests whose stages or objectives no longer exist, and save bloat. With solo it compares a save from before a test with one from after it and reports only what changed. It only reads saves and can hide your character name for sharing.</p>
       <p class="use">Run sf-save-health check on a save before you load it after changing your mod list.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">.NET 9</span><span class="chip">reads only</span><span class="chip">GPL-3.0</span></div>
-      <p class="meta">version 0.7.4 &middot; released 2026-11-23 &middot; <a href="https://github.com/taosecurity/sf-save-health/releases/tag/v0.7.4" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.7.5 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-save-health/releases/tag/v0.7.5" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-test-plan">
@@ -474,7 +475,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>It tells you offline whether a Papyrus function or event exists in Starfield, which script it is on and which official flags it carries, such as Latent and DebugOnly. It checks your .psc or .pex scripts for calls that do nothing on Xbox and PlayStation or should never ship, and it can run as an MCP server so that AI agents look names up instead of inventing them.</p>
       <p class="use">Look a function up with sf-papyrus-ref lookup Debug.Notification, or check a mod&#x27;s scripts before you publish it.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">Python 3.9+</span><span class="chip">reads only</span><span class="chip">MIT</span></div>
-      <p class="meta">version 0.2.4 &middot; released 2026-11-24 &middot; <a href="https://github.com/taosecurity/sf-papyrus-ref/releases/tag/v0.2.4" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.2.5 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-papyrus-ref/releases/tag/v0.2.5" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="sf-patch-day">
@@ -482,7 +483,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
       <p>After a Starfield update it tells you which of your SFSE plugins still load, for the plugins you have installed or a download you&#x27;re about to install, and whether SFSE and the Address Library are ready for the new game version. For mod authors, its drift command checks whether the update changed the records, quest stages and script functions your mod relies on, so you know whether to rebuild. Since 0.2.0 it finds those functions and quest stages by reading your mod&#x27;s compiled scripts.</p>
       <p class="use">Run sf-patch-day dlls after a game update, before you launch the game.</p>
       <div class="chips"><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">Python 3.9+</span><span class="chip">reads only</span><span class="chip">MIT</span></div>
-      <p class="meta">version 0.5.3 &middot; released 2026-11-27 &middot; <a href="https://github.com/taosecurity/sf-patch-day/releases/tag/v0.5.3" style="position: relative; z-index: 1">download</a></p>
+      <p class="meta">version 0.5.4 &middot; released 2026-12-10 &middot; <a href="https://github.com/taosecurity/sf-patch-day/releases/tag/v0.5.4" style="position: relative; z-index: 1">download</a></p>
       <span class="go" aria-hidden="true">Open on GitHub &rarr;</span>
     </article>
     <article class="card" id="voice-tool">
