@@ -85,4 +85,4 @@ Richard Bejtlich of [Richard Presents Starfield Essentials](https://www.youtube.
 
 These are unofficial pages, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.
 
-The hub is a single self-contained `index.html` with no external dependencies. It is MIT licensed; see [LICENSE](LICENSE). Each site and tool has its own license, named in its repo.
+The hub is one page, `index.html`, whose stylesheets and scripts are in `assets/` in this repo, and it loads nothing from other websites. It is MIT licensed; see [LICENSE](LICENSE). Each site and tool has its own license, named in its repo.
