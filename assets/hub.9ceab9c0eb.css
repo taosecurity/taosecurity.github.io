@@ -1,0 +1,17 @@
+main > .lead { display: grid; gap: 28px; min-width: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 12px; }
+.card { position: relative; scroll-margin-top: 16px; }
+.card:target { outline: 2px solid hsl(var(--h) 60% 50%); outline-offset: 2px; }
+.card h3 { font-size: 17px; font-weight: 650; }
+.card h3 a { color: var(--fg); text-decoration: none; }
+.card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+.card:hover { border-color: hsl(var(--h) 60% 62%); }
+.card h3 a:focus-visible { outline: none; }
+.card:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.card p { font-size: 14.5px; color: var(--muted); }
+.card .use { color: var(--fg); }
+.card a.over { position: relative; z-index: 1; }  
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: 12.5px var(--mono); background: var(--panel2); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; font-variant-numeric: tabular-nums; }
+.card .meta { font: 12px var(--mono); color: var(--muted); }
+.go { font-size: 14px; font-weight: 600; color: var(--accent); }
