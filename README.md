@@ -38,7 +38,7 @@ What's new: see the top of the [live page](https://taosecurity.github.io/).
 
 - [Uploading a Mod to Starfield Creations: A Worked Example](https://taosecurity.github.io/starfield-creations-upload/) walks through one real upload of a finished plugin to Bethesda Creations, with every screen.
 - [Where does this grave scene come from?](https://taosecurity.github.io/starfield-scene-hunt/) traces a scene a player saw in the game to the mod that adds it, step by step.
-- [Do Vortex mods and Creations really have separate load orders?](https://taosecurity.github.io/starfield-load-order-facts/) tests the claim that Vortex mods and Creations have separate load orders.
+- [Do Vortex mods and Creations really have separate load orders?](https://taosecurity.github.io/starfield-load-order-facts/) checks a claim about Plugins.txt in the game's code and in the game.
 - [Using Richard's Public Modding Tools](https://taosecurity.github.io/starfield-pmt-guide/) shows how to check, patch, build, test and release mods with the public modding tools.
 - [Help Richard Help You](https://taosecurity.github.io/starfield-help-richard-help-you/) explains how to collect your logs, load order and saves when one of Richard's mods misbehaves.
 - [Starfield Bug-Fix Patches Compared](https://taosecurity.github.io/starfield-bug-fix-patches/) compares the Unofficial Starfield Patch and the Starfield Community Patch fix by fix.
