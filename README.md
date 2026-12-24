@@ -36,9 +36,9 @@ What's new: see the top of the [live page](https://taosecurity.github.io/).
 
 **Help and investigations:**
 
-- [Starfield Creations Upload Walkthrough](https://taosecurity.github.io/starfield-creations-upload/) walks through one real upload of a finished plugin to Bethesda Creations, with every screen.
-- [Scene Hunt: The Kneeling Mourner](https://taosecurity.github.io/starfield-scene-hunt/) traces a scene a player saw in the game to the mod that adds it, step by step.
-- [Load Order Facts: Plugins.txt and Creations](https://taosecurity.github.io/starfield-load-order-facts/) tests the claim that Vortex mods and Creations have separate load orders.
+- [Uploading a Mod to Starfield Creations: A Worked Example](https://taosecurity.github.io/starfield-creations-upload/) walks through one real upload of a finished plugin to Bethesda Creations, with every screen.
+- [Where does this grave scene come from?](https://taosecurity.github.io/starfield-scene-hunt/) traces a scene a player saw in the game to the mod that adds it, step by step.
+- [Do Vortex mods and Creations really have separate load orders?](https://taosecurity.github.io/starfield-load-order-facts/) tests the claim that Vortex mods and Creations have separate load orders.
 - [Using Richard's Public Modding Tools](https://taosecurity.github.io/starfield-pmt-guide/) shows how to check, patch, build, test and release mods with the public modding tools.
 - [Help Richard Help You](https://taosecurity.github.io/starfield-help-richard-help-you/) explains how to collect your logs, load order and saves when one of Richard's mods misbehaves.
 - [Starfield Bug-Fix Patches Compared](https://taosecurity.github.io/starfield-bug-fix-patches/) compares the Unofficial Starfield Patch and the Starfield Community Patch fix by fix.
@@ -77,7 +77,7 @@ Each tool's card shows its latest version and links to its download page.
 
 ## Found a mistake?
 
-Open an issue in the repo of the site or tool it's about. The "About" section at the bottom of the hub links to each one's issue page. For the hub itself, open an issue: https://github.com/taosecurity/taosecurity.github.io/issues
+Open an issue in the repo of the site or tool it's about. The "About this page" section at the bottom of the hub links to each one's issue page. For the hub itself, open an issue: https://github.com/taosecurity/taosecurity.github.io/issues
 
 ## Credits and license
 
