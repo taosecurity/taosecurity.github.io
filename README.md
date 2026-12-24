@@ -79,10 +79,10 @@ Each tool's card shows its latest version and links to its download page.
 
 Open an issue in the repo of the site or tool it's about. The "About" section at the bottom of the hub links to each one's issue page. For the hub itself, open an issue: https://github.com/taosecurity/taosecurity.github.io/issues
 
-## Credits and License
+## Credits and license
 
 Richard Bejtlich of [Richard Presents Starfield Essentials](https://www.youtube.com/@RichardBejtlich) made these pages.
 
 These are unofficial pages, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.
 
-The hub is one page, `index.html`, whose stylesheets and scripts are in `assets/` in this repo, and it loads nothing from other websites. It is MIT licensed; see [LICENSE](LICENSE). Each site and tool has its own license, named in its repo.
+The hub is one page, `index.html`, whose stylesheets and scripts are in `assets/` in this repo, and it loads nothing from other websites. It is MIT licensed; see [LICENSE](LICENSE). Each site and tool has its own license, named in its repo. Starfield and its names, text and data belong to their owners.
