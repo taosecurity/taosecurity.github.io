@@ -11,7 +11,7 @@
  "facts": {
   "counts": [
    "20 sites",
-   "17 tools"
+   "18 tools"
   ],
   "game": "1.16.244"
  },
@@ -30,8 +30,8 @@
  "kit": "1",
  "pages": {
   "index.html": {
-   "date": "2026-12-28",
-   "hash": "4b249e155a4f707bd745e5e787abd9d57a3dcb9e2ac251decea07199d5fd71e7"
+   "date": "2026-12-29",
+   "hash": "34f2195ecad50284fb7c320cf60432d12a72b4ef7a7a715c8ffe713f5399f64e"
   }
  },
  "schema": 1
